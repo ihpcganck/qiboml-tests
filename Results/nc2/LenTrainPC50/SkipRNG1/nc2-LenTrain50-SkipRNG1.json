@@ -1,0 +1,12 @@
+{
+  "TRAIN": {
+    "Circuit": "qcnn-margin4",
+    "nc": 2,
+    "LenTrainPC": 50,
+    "SkipRNG": 1
+  },
+  "METRIC": {
+    "Loss": 0.1952441897200595,
+    "TestAccuracy": 0.5299999713897705
+  }
+}
